@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { StylistItemAnalysis } from '../types/stylist';
 import { Copy, Check, Info, Sparkles, Layers, Compass } from 'lucide-react';
+import { ColorHarmoniesSection } from './ColorHarmoniesSection';
 
 interface ItemAnalysisCardProps {
   heroImage: string;
@@ -149,6 +150,12 @@ export const ItemAnalysisCard: React.FC<ItemAnalysisCardProps> = ({ heroImage, a
           </div>
         </div>
       </div>
+
+      {/* Harmonic Color Science: Complementary and Analogous Palettes */}
+      <ColorHarmoniesSection
+        primaryColors={analysis.primaryColors}
+        itemName={analysis.name}
+      />
     </div>
   );
 };
