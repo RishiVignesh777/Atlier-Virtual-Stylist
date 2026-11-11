@@ -36,6 +36,19 @@ export const PRESET_ITEMS: PresetItem[] = [
           'Anchor the look with grounded neutral footwear (tan leather, nude suede, or optic white leather)',
           'Opt for warm yellow-gold jewelry to harmonize with the amber and ochre undertones',
         ],
+        sizingGuide: {
+          fitTendency: 'Forgiving / Flowy Fit',
+          stretchFactor: 'Rigid / Non-Stretch (0% Give)',
+          primaryMeasurementAnchor: 'Natural High Waist (Narrowest Point above navel)',
+          silhouetteFitProfile: 'A-Line Accordion Pleats (Zero hip or thigh restriction)',
+          fabricBehavior: 'Woven lightweight georgette with vertical accordion memory; flows freely without clinging or bagging',
+          tailoringNotes: 'Hem alterations require specialized micro-hemming to protect heat-set pleat tension; always measure drop length wearing your intended shoe heel heights.',
+          sizingTips: [
+            'Fit strictly by your natural high-waist circumference — hip and thigh measurements are irrelevant due to the generous pleated A-line flare.',
+            'Because woven georgette has zero elastane give, leave 0.5" breathing ease at the waistband unless the model includes an elasticized or smocked back band.',
+            'For optimal proportions, ensure the hemline lands at the narrowest portion of your lower leg (mid-calf to just above ankle bone). Petite heights (<5\'4") should anchor high on the ribcage.',
+          ],
+        },
       },
       outfits: [
         {
@@ -324,6 +337,19 @@ export const PRESET_ITEMS: PresetItem[] = [
           'For corporate power dressing, pair with crisp monochrome charcoal or ivory tailoring',
           'For evening, commit to decadent low-contrast textures: sheer chiffons, leather, and smoked crystal',
         ],
+        sizingGuide: {
+          fitTendency: 'Size Up If Between Sizes',
+          stretchFactor: 'Rigid / Non-Stretch (0% Give)',
+          primaryMeasurementAnchor: 'Shoulder Point-to-Point (Acromion Bone) & Bust Apex',
+          silhouetteFitProfile: 'Tailored Sartorial Structure (Padded shoulders with contoured waistline)',
+          fabricBehavior: 'Dense cotton velvet with zero horizontal stretch and structured canvas interior; holds sharp shape firmly',
+          tailoringNotes: 'Shoulder pad reconstruction is expensive. Always purchase jacket to fit your shoulders perfectly; waist suppression and sleeve shortening are simple alterations for any tailor.',
+          sizingTips: [
+            'Anchor sizing strictly to your across-shoulder breadth — shoulder seams must align cleanly with the bone edge without denting or divoting.',
+            'Because velvet pile and satin lining offer zero stretch, size up if planning to layer over chunky autumn knits or if between sizes.',
+            'Button closure test: when buttoned, lapels should lie completely flat against the chest without pulling or creating an "X" crease across the waist.',
+          ],
+        },
       },
       outfits: [
         {

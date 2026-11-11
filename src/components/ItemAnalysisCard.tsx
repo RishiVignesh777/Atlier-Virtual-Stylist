@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { StylistItemAnalysis } from '../types/stylist';
 import { Copy, Check, Info, Sparkles, Layers, Compass } from 'lucide-react';
 import { ColorHarmoniesSection } from './ColorHarmoniesSection';
+import { GarmentSizingSection } from './GarmentSizingSection';
 
 interface ItemAnalysisCardProps {
   heroImage: string;
@@ -150,6 +151,9 @@ export const ItemAnalysisCard: React.FC<ItemAnalysisCardProps> = ({ heroImage, a
           </div>
         </div>
       </div>
+
+      {/* Garment Sizing & Fit Intelligence */}
+      <GarmentSizingSection analysis={analysis} />
 
       {/* Harmonic Color Science: Complementary and Analogous Palettes */}
       <ColorHarmoniesSection

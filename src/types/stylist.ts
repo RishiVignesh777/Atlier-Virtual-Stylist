@@ -4,6 +4,24 @@ export interface ColorSwatch {
   role: 'Dominant' | 'Accent' | 'Base';
 }
 
+export interface GarmentSizingGuide {
+  fitTendency:
+    | 'True to Size'
+    | 'Size Up If Between Sizes'
+    | 'Size Down For Tailored Fit'
+    | 'Forgiving / Flowy Fit';
+  stretchFactor:
+    | 'Rigid / Non-Stretch (0% Give)'
+    | 'Low / Mechanical Give (1-2%)'
+    | 'Moderate Stretch (3-5% Elastane)'
+    | 'High Elasticity / Ribbed Knit (10%+)';
+  primaryMeasurementAnchor: string;
+  silhouetteFitProfile: string;
+  fabricBehavior: string;
+  tailoringNotes: string;
+  sizingTips: string[];
+}
+
 export interface StylistItemAnalysis {
   name: string;
   category: string;
@@ -13,6 +31,7 @@ export interface StylistItemAnalysis {
   materialTexture: string;
   whyItsChallenging: string;
   stylingRules: string[];
+  sizingGuide?: GarmentSizingGuide;
 }
 
 export type PieceRole =

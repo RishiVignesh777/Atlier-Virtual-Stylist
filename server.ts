@@ -102,6 +102,14 @@ Your task:
    - Extract 3 to 5 key colors from the item (with descriptive color name, precise hex code like #b3543b, and role: "Dominant", "Accent", or "Base").
    - Pinpoint WHY this item is challenging to style (e.g. bold print, unusual texture, delicate color, unique volume).
    - Provide 3-4 golden stylist rules for pairing this item.
+   - Provide garment sizing tips based on the identified fabric type and silhouette characteristics:
+     * fitTendency ('True to Size', 'Size Up If Between Sizes', 'Size Down For Tailored Fit', 'Forgiving / Flowy Fit')
+     * stretchFactor ('Rigid / Non-Stretch (0% Give)', 'Low / Mechanical Give (1-2%)', 'Moderate Stretch (3-5% Elastane)', 'High Elasticity / Ribbed Knit (10%+)')
+     * primaryMeasurementAnchor (e.g. "Natural High Waist (Narrowest Point)", "Shoulder Point-to-Point & Chest Apex")
+     * silhouetteFitProfile (e.g. "A-Line Flared / Free Hip", "Structured Tailored Contoured Waist")
+     * fabricBehavior (how the fabric drapes, stretches, or holds form)
+     * tailoringNotes (hem adjustments, alteration feasibility)
+     * sizingTips (3 concise actionable fit recommendations)
 
 2. Generate EXACTLY 3 distinct, complete, highly-cohesive outfits that feature THIS exact item as the hero piece:
    - "Casual" (Off-duty, weekend brunch, stylish daytime stroll, effortless chic)
@@ -172,6 +180,46 @@ Respond ONLY with valid JSON matching the exact schema.
                 stylingRules: {
                   type: Type.ARRAY,
                   items: { type: Type.STRING },
+                },
+                sizingGuide: {
+                  type: Type.OBJECT,
+                  properties: {
+                    fitTendency: {
+                      type: Type.STRING,
+                      enum: [
+                        'True to Size',
+                        'Size Up If Between Sizes',
+                        'Size Down For Tailored Fit',
+                        'Forgiving / Flowy Fit',
+                      ],
+                    },
+                    stretchFactor: {
+                      type: Type.STRING,
+                      enum: [
+                        'Rigid / Non-Stretch (0% Give)',
+                        'Low / Mechanical Give (1-2%)',
+                        'Moderate Stretch (3-5% Elastane)',
+                        'High Elasticity / Ribbed Knit (10%+)',
+                      ],
+                    },
+                    primaryMeasurementAnchor: { type: Type.STRING },
+                    silhouetteFitProfile: { type: Type.STRING },
+                    fabricBehavior: { type: Type.STRING },
+                    tailoringNotes: { type: Type.STRING },
+                    sizingTips: {
+                      type: Type.ARRAY,
+                      items: { type: Type.STRING },
+                    },
+                  },
+                  required: [
+                    'fitTendency',
+                    'stretchFactor',
+                    'primaryMeasurementAnchor',
+                    'silhouetteFitProfile',
+                    'fabricBehavior',
+                    'tailoringNotes',
+                    'sizingTips',
+                  ],
                 },
               },
               required: [
