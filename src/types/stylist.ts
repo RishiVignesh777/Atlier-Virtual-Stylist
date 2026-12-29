@@ -22,6 +22,28 @@ export interface GarmentSizingGuide {
   sizingTips: string[];
 }
 
+export type SeasonName = 'Spring' | 'Summer' | 'Autumn' | 'Winter';
+
+export interface SeasonalLayeringStrategy {
+  season: SeasonName;
+  tempRange: string;
+  moodTitle: string;
+  layeringFormula: {
+    baseLayer: string;
+    midLayer: string;
+    outerLayer: string;
+  };
+  keyFabrics: string[];
+  footwearAndLegwear: string;
+  layeringTechnique: string;
+  colorShiftNote: string;
+}
+
+export interface SeasonalTransitionGuide {
+  wearabilitySummary: string;
+  strategies: SeasonalLayeringStrategy[];
+}
+
 export interface StylistItemAnalysis {
   name: string;
   category: string;
@@ -32,6 +54,7 @@ export interface StylistItemAnalysis {
   whyItsChallenging: string;
   stylingRules: string[];
   sizingGuide?: GarmentSizingGuide;
+  seasonalGuide?: SeasonalTransitionGuide;
 }
 
 export type PieceRole =

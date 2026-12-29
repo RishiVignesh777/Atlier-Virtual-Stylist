@@ -110,6 +110,17 @@ Your task:
      * fabricBehavior (how the fabric drapes, stretches, or holds form)
      * tailoringNotes (hem adjustments, alteration feasibility)
      * sizingTips (3 concise actionable fit recommendations)
+   - Provide a 4-season transition guide explaining how to layer and wear this item across Spring, Summer, Autumn, and Winter:
+     * wearabilitySummary (1-2 sentence overview of year-round versatility)
+     * strategies: array of EXACTLY 4 objects (Spring, Summer, Autumn, Winter), each containing:
+       - season ('Spring' | 'Summer' | 'Autumn' | 'Winter')
+       - tempRange (e.g. "55°F – 72°F / 13°C – 22°C")
+       - moodTitle (short chic seasonal concept title)
+       - layeringFormula: { baseLayer, midLayer, outerLayer }
+       - keyFabrics (3 ideal companion fabric textures for that season)
+       - footwearAndLegwear (shoe + tights/sock recommendation)
+       - layeringTechnique (concise practical styling/layering tip)
+       - colorShiftNote (how to shift companion colors to suit that season)
 
 2. Generate EXACTLY 3 distinct, complete, highly-cohesive outfits that feature THIS exact item as the hero piece:
    - "Casual" (Off-duty, weekend brunch, stylish daytime stroll, effortless chic)
@@ -220,6 +231,53 @@ Respond ONLY with valid JSON matching the exact schema.
                     'tailoringNotes',
                     'sizingTips',
                   ],
+                },
+                seasonalGuide: {
+                  type: Type.OBJECT,
+                  properties: {
+                    wearabilitySummary: { type: Type.STRING },
+                    strategies: {
+                      type: Type.ARRAY,
+                      items: {
+                        type: Type.OBJECT,
+                        properties: {
+                          season: {
+                            type: Type.STRING,
+                            enum: ['Spring', 'Summer', 'Autumn', 'Winter'],
+                          },
+                          tempRange: { type: Type.STRING },
+                          moodTitle: { type: Type.STRING },
+                          layeringFormula: {
+                            type: Type.OBJECT,
+                            properties: {
+                              baseLayer: { type: Type.STRING },
+                              midLayer: { type: Type.STRING },
+                              outerLayer: { type: Type.STRING },
+                            },
+                            required: ['baseLayer', 'midLayer', 'outerLayer'],
+                          },
+                          keyFabrics: {
+                            type: Type.ARRAY,
+                            items: { type: Type.STRING },
+                          },
+                          footwearAndLegwear: { type: Type.STRING },
+                          layeringTechnique: { type: Type.STRING },
+                          colorShiftNote: { type: Type.STRING },
+                        },
+                        required: [
+                          'season',
+                          'tempRange',
+                          'moodTitle',
+                          'layeringFormula',
+                          'keyFabrics',
+                          'footwearAndLegwear',
+                          'layeringTechnique',
+                          'colorShiftNote',
+                        ],
+                      },
+                    },
+                  },
+                  required: ['wearabilitySummary', 'strategies'],
                 },
               },
               required: [

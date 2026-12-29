@@ -3,6 +3,7 @@ import { StylistItemAnalysis } from '../types/stylist';
 import { Copy, Check, Info, Sparkles, Layers, Compass } from 'lucide-react';
 import { ColorHarmoniesSection } from './ColorHarmoniesSection';
 import { GarmentSizingSection } from './GarmentSizingSection';
+import { SeasonalTransitionSection } from './SeasonalTransitionSection';
 
 interface ItemAnalysisCardProps {
   heroImage: string;
@@ -154,6 +155,9 @@ export const ItemAnalysisCard: React.FC<ItemAnalysisCardProps> = ({ heroImage, a
 
       {/* Garment Sizing & Fit Intelligence */}
       <GarmentSizingSection analysis={analysis} />
+
+      {/* Four-Season Transition & Layering Guide */}
+      <SeasonalTransitionSection analysis={analysis} />
 
       {/* Harmonic Color Science: Complementary and Analogous Palettes */}
       <ColorHarmoniesSection

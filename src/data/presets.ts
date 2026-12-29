@@ -49,6 +49,72 @@ export const PRESET_ITEMS: PresetItem[] = [
             'For optimal proportions, ensure the hemline lands at the narrowest portion of your lower leg (mid-calf to just above ankle bone). Petite heights (<5\'4") should anchor high on the ribcage.',
           ],
         },
+        seasonalGuide: {
+          wearabilitySummary:
+            'Lightweight woven georgette with accordion pleats makes this skirt a true four-season anchor: breezy enough for July heat and effortlessly warm in January once layered over invisible thermal tights and tall boots.',
+          strategies: [
+            {
+              season: 'Spring',
+              tempRange: '55°F – 72°F / 13°C – 22°C',
+              moodTitle: 'Garden Trench & Crisp Poplin',
+              layeringFormula: {
+                baseLayer: 'Tucked white cotton poplin button-down with sleeves rolled to forearm',
+                midLayer: 'Soft olive-sage merino cardigan draped lightly across the shoulders',
+                outerLayer: 'Unlined cropped sand trench coat worn open',
+              },
+              keyFabrics: ['Cotton poplin', 'Fine merino knit', 'Water-resistant gabardine'],
+              footwearAndLegwear: 'Bare legs with pointed nude slingbacks or minimal white leather sneakers',
+              layeringTechnique:
+                'Leave the trench unbuttoned so the accordion pleat movement flashes as you walk; knot the cardigan asymmetrically to balance print density.',
+              colorShiftNote: 'Highlight the skirt’s oatmeal cream and olive sage flecks for a fresh spring lift.',
+            },
+            {
+              season: 'Summer',
+              tempRange: '74°F – 92°F / 23°C – 33°C',
+              moodTitle: 'Sunlit Linen & Bare Shoulders',
+              layeringFormula: {
+                baseLayer: 'Fitted ivory ribbed knit tank or silk halter camisole',
+                midLayer: 'Sheer open-weave linen shirt tied loosely at the waist (optional shade)',
+                outerLayer: 'No outerwear needed — finish with raffia tote & tortoiseshell shades',
+              },
+              keyFabrics: ['Breathable linen', 'Silk habotai', 'Lightweight ribbed cotton'],
+              footwearAndLegwear: 'Minimalist tan leather flat sandals or low-heel strappy slides',
+              layeringTechnique:
+                'Keep the upper torso sleek and fully tucked into the high waistband so the skirt’s airy georgette pleats circulate air freely.',
+              colorShiftNote: 'Pull out the bright cream and mustard ochre highlights for warm golden-hour ease.',
+            },
+            {
+              season: 'Autumn',
+              tempRange: '48°F – 64°F / 9°C – 18°C',
+              moodTitle: 'Cozy Knit & Tailored Camel',
+              layeringFormula: {
+                baseLayer: 'Fine-gauge espresso long-sleeve crewneck or silk shell',
+                midLayer: 'Chunky oatmeal cable-knit sweater with a subtle front French tuck',
+                outerLayer: 'Structured camel wool blazer or cropped cognac suede jacket',
+              },
+              keyFabrics: ['Cable-knit wool', 'Brushed camel flannel', 'Smooth cognac leather'],
+              footwearAndLegwear: 'Sheer dark bronze tights (on brisk days) with almond suede ankle boots',
+              layeringTechnique:
+                'Tuck just 3 inches of the sweater hem at center-front to expose the smocked drawstring waist and keep chunky knitwear from overwhelming the pleats.',
+              colorShiftNote: 'Lean into terracotta rust, espresso bronze, and amber ochre tones.',
+            },
+            {
+              season: 'Winter',
+              tempRange: '25°F – 45°F / -4°C – 7°C',
+              moodTitle: 'Invisible Warmth & Knee-High Boots',
+              layeringFormula: {
+                baseLayer: 'Fleece-lined sheer-illusion espresso tights + thermal silk tank',
+                midLayer: 'Fitted cashmere mock-neck sweater in cream or deep rust',
+                outerLayer: 'Full-length double-faced wool maxi coat overlapping the skirt hem',
+              },
+              keyFabrics: ['Thermal knit tights', 'Brushed cashmere', 'Heavy boiled wool'],
+              footwearAndLegwear: 'Fitted espresso leather knee-high boots running seamlessly under the hem',
+              layeringTechnique:
+                'Tuck the boot shaft cleanly beneath the midi hemline so zero leg skin is exposed to cold wind while keeping the accordion silhouette uninterrupted.',
+              colorShiftNote: 'Ground the floral print against rich espresso, warm cream, and brushed brass.',
+            },
+          ],
+        },
       },
       outfits: [
         {
@@ -348,6 +414,72 @@ export const PRESET_ITEMS: PresetItem[] = [
             'Anchor sizing strictly to your across-shoulder breadth — shoulder seams must align cleanly with the bone edge without denting or divoting.',
             'Because velvet pile and satin lining offer zero stretch, size up if planning to layer over chunky autumn knits or if between sizes.',
             'Button closure test: when buttoned, lapels should lie completely flat against the chest without pulling or creating an "X" crease across the waist.',
+          ],
+        },
+        seasonalGuide: {
+          wearabilitySummary:
+            'While deep-pile cotton velvet naturally excels in cooler months, pairing this emerald blazer with crisp cotton basics lets it work effortlessly in spring and air-conditioned summer evenings.',
+          strategies: [
+            {
+              season: 'Spring',
+              tempRange: '56°F – 70°F / 13°C – 21°C',
+              moodTitle: 'Fresh High-Low Tailoring',
+              layeringFormula: {
+                baseLayer: 'Relaxed white slub cotton tee or crisp blue-and-white striped shirt',
+                midLayer: 'Fine silk neckerchief tucked loosely at the collar',
+                outerLayer: 'Emerald velvet blazer worn open with sleeves pushed slightly back',
+              },
+              keyFabrics: ['Slub cotton', 'Crisp poplin', 'Light-wash vintage denim'],
+              footwearAndLegwear: 'Bare ankles with walnut penny loafers or crisp cream sneakers',
+              layeringTechnique:
+                'Keep the blazer unfastened and break up the opulent velvet texture with matte, sunlit daytime cottons and relaxed denim.',
+              colorShiftNote: 'Brighten deep emerald against ecru white, faded indigo, and sunlit gold.',
+            },
+            {
+              season: 'Summer',
+              tempRange: '72°F – 86°F / 22°C – 30°C',
+              moodTitle: 'After-Hours AC Layer',
+              layeringFormula: {
+                baseLayer: 'Weightless black or champagne silk bias camisole',
+                midLayer: 'Minimal collarbone chain — no extra fabric bulk underneath',
+                outerLayer: 'Blazer draped strictly over the shoulders for breezy evening styling',
+              },
+              keyFabrics: ['Mulberry silk satin', 'Open-weave linen trousers', 'Breathable cotton'],
+              footwearAndLegwear: 'Minimalist strappy heeled sandals or open-back leather mules',
+              layeringTechnique:
+                'Wear cape-style across the shoulders rather than putting arms into the satin-lined sleeves so you stay cool outdoors and polished indoors.',
+              colorShiftNote: 'Offset velvet richness with airy champagne silk, bone ivory, and bare skin.',
+            },
+            {
+              season: 'Autumn',
+              tempRange: '46°F – 62°F / 8°C – 17°C',
+              moodTitle: 'Sartorial Velvet Peak Season',
+              layeringFormula: {
+                baseLayer: 'Thin-ribbed merino turtleneck in warm ivory or charcoal',
+                midLayer: 'Optional tailored wool waistcoat or wide leather waist belt',
+                outerLayer: 'Emerald velvet blazer buttoned cleanly to sculpt the waist',
+              },
+              keyFabrics: ['Fine merino wool', 'Tobacco suede', 'Tailored wool-crepe'],
+              footwearAndLegwear: 'Pointed espresso leather pumps or suede ankle boots with ribbed socks',
+              layeringTechnique:
+                'Use slim-knit turtlenecks under the structured sleeves to avoid bulk while elevating the plush contrast between matte wool and lustrous velvet.',
+              colorShiftNote: 'Pair with antique gold, forest moss, and warm tobacco suede.',
+            },
+            {
+              season: 'Winter',
+              tempRange: '24°F – 44°F / -4°C – 7°C',
+              moodTitle: 'Opulent Suiting Mid-Layer',
+              layeringFormula: {
+                baseLayer: 'Thermal silk-blend bodysuit or fitted cashmere mock-neck',
+                midLayer: 'Emerald velvet blazer worn buttoned as the structured core layer',
+                outerLayer: 'Generous black or camel double-faced wool overcoat with cashmere scarf',
+              },
+              keyFabrics: ['Heavy cashmere', 'Matte leather trousers', 'Double-faced wool'],
+              footwearAndLegwear: 'Insulated pointed leather boots paired with tailored wool or leather pants',
+              layeringTechnique:
+                'Choose a winter overcoat with generous dropped raglan shoulders so the blazer’s padded peak-lapel structure sits smoothly underneath.',
+              colorShiftNote: 'Anchor the jewel sheen with obsidian black, dark espresso, and smoked crystal.',
+            },
           ],
         },
       },
