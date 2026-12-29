@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { OutfitOption, OutfitPiece } from '../types/stylist';
 import { ShopSimilarSection } from './ShopSimilarSection';
+import { BudgetBreakdownSection } from './BudgetBreakdownSection';
+import { calculateOutfitBudget, estimatePiecePrice, formatRange } from '../utils/budgetCalculator';
 import {
   Sparkles,
   Camera,
@@ -218,6 +220,17 @@ export const OutfitViewer: React.FC<OutfitViewerProps> = ({
                         </li>
                       ))}
                     </ul>
+                    {(() => {
+                      const budget = calculateOutfitBudget(outfit, 'as-styled');
+                      return (
+                        <div className="mt-3 pt-2.5 border-t border-[#efe9df] flex items-center justify-between text-[11px]">
+                          <span className="text-[#78716c] font-medium">Est. to complete</span>
+                          <span className="font-mono font-bold text-[#1c1917]">
+                            {formatRange(budget.completeLookMinUsd, budget.completeLookMaxUsd, 'USD')}
+                          </span>
+                        </div>
+                      );
+                    })()}
                   </div>
 
                   <button
@@ -534,6 +547,20 @@ export const OutfitViewer: React.FC<OutfitViewerProps> = ({
         </div>
       )}
 
+      {/* ESTIMATED PRICE RANGE CALCULATOR & BUDGET BREAKDOWN */}
+      {outfits.length > 0 && currentOutfit && (
+        <div className="pt-2">
+          <BudgetBreakdownSection
+            outfits={outfits}
+            selectedOutfitId={currentOutfit.id}
+            onSelectOutfit={(id) => {
+              setSelectedOutfitId(id);
+              if (viewMode === 'side-by-side') setViewMode('focused');
+            }}
+          />
+        </div>
+      )}
+
       {/* SHOP SIMILAR ITEMS SECTION FOR THE CURRENT OUTFIT */}
       {currentOutfit && (
         <div className="pt-2">
@@ -611,6 +638,18 @@ export const OutfitViewer: React.FC<OutfitViewerProps> = ({
                 <p className="text-xs font-semibold text-[#1c1917]">
                   {activePieceModal.retailCategory || `${activePieceModal.role} Collection`}
                 </p>
+
+                {(() => {
+                  const est = estimatePiecePrice(activePieceModal, 'as-styled');
+                  return (
+                    <div className="mt-2 pt-2 border-t border-[#f0eae0] flex items-center justify-between text-[11px]">
+                      <span className="text-[#78716c]">Est. price range ({est.tierLabel.split('/')[0]?.trim()}):</span>
+                      <span className="font-mono font-bold text-[#1c1917]">
+                        {formatRange(est.minUsd, est.maxUsd, 'USD')}
+                      </span>
+                    </div>
+                  );
+                })()}
 
                 <div className="mt-2 pt-2 border-t border-[#f0eae0] flex items-center justify-between">
                   <span className="text-[10px] text-[#78716c]">Search directive:</span>
